@@ -25,9 +25,9 @@ with C# and a relational database as a university project.
 
 `C#` `WinForms` `SQL`
 
-### HotelFlow — coming soon
+### [HotelFlow](https://github.com/newdevchristine/HotelFlow)
 React hotel-management interface with dashboard, reservations, guests,
-payments, and cleaning pages. Repository cleanup in progress.
+payments, and cleaning pages.
 
 `React` `Vite` `Tailwind CSS`
 
