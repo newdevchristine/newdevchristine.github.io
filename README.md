@@ -10,7 +10,7 @@ dashboards, and the documentation to explain them.
 
 ## Projects
 
-### [Library Microservices Project](https://github.com/newdevchristine/pharmacy-management-0)
+### [Library Microservices Project](https://github.com/newdevchristine/LibraryMicroservicesProject)
 Two independent .NET Web API services (BookService and UserService), each
 layered as Api / Application / Domain / Infrastructure, with CQRS-style
 commands and queries, full CRUD, OpenAPI documentation, and a React +
@@ -19,7 +19,7 @@ pattern) so the services run anywhere without database setup.
 
 `C#` `.NET` `Web API` `CQRS` `React` `TypeScript`
 
-### [Pharmacy Management System](https://github.com/newdevchristine/PharmacyManagementSystem)
+### [Pharmacy Management System](https://github.com/newdevchristine/pharmacy-management-0)
 Desktop application for pharmacy inventory and sales management, built
 with C# and a relational database as a university project.
 
