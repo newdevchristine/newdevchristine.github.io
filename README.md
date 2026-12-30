@@ -10,7 +10,7 @@ dashboards, and the documentation to explain them.
 
 ## Projects
 
-### [Library Microservices Project](https://github.com/newdevchristine/LibraryMicroservicesProject)
+### [Library Microservices Project](https://github.com/newdevchristine/pharmacy-management-0)
 Two independent .NET Web API services (BookService and UserService), each
 layered as Api / Application / Domain / Infrastructure, with CQRS-style
 commands and queries, full CRUD, OpenAPI documentation, and a React +
