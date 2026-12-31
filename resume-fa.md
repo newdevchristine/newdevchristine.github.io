@@ -1,3 +1,13 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap');
+section { direction: rtl; text-align: right; font-family: 'Vazirmatn', Tahoma, sans-serif; line-height: 2; color: #2b2b2b; }
+section h1 { color: #14365e; }
+section h2 { color: #14365e; border-bottom: 2px solid #c9a227; padding-bottom: 4px; margin-top: 28px; }
+section ul { padding-right: 20px; padding-left: 0; }
+section a { color: #1a6b4a; text-decoration: none; }
+section a:hover { text-decoration: underline; }
+section strong { color: #14365e; }
+</style>
 
 # سید علی بختیاری
 
@@ -12,13 +22,13 @@
 
 ## پروژه‌های دانشگاهی و شخصی
 
-**سیستم میکروسرویس کتابخانه** — [newdevchristine/LibraryMicroservicesProject](https://github.com/newdevchristine/LibraryMicroservicesProject)
+**سیستم میکروسرویس کتابخانه** — [github.com/newdevchristine/LibraryMicroservicesProject](https://github.com/newdevchristine/LibraryMicroservicesProject)
 پروژه دانشگاهی شامل دو سرویس مستقل .NET (کتاب و کاربر) و داشبورد React/TypeScript، با عملیات CRUD و مستندات OpenAPI.
 
-**HotelFlow — سیستم مدیریت هتل** — [newdevchristine/HotelFlow](https://github.com/newdevchristine/HotelFlow)
+**HotelFlow — سیستم مدیریت هتل** — [github.com/newdevchristine/HotelFlow](https://github.com/newdevchristine/HotelFlow)
 در پروژه آزمایشگاه مهندسی نرم‌افزار، پنج صفحه داشبورد، رزروها، مهمانان، حسابداری و خانه‌داری را با React و Tailwind نوشتم (رابط فارسی راست‌چین)
 
-**پنل مدیریت داروخانه** — [PharmacyManagementSystem](https://github.com/newdevchristine/pharmacy-management-0)
+**پنل مدیریت داروخانه** — [github.com/newdevchristine/PharmacyManagementSystem](https://github.com/newdevchristine/PharmacyManagementSystem)
 نرم‌افزار دسکتاپ C# با پایگاه داده رابطه‌ای برای ثبت و سازمان‌دهی موجودی و فروش داروخانه.
 
 ## مهارت‌ها

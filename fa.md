@@ -1,6 +1,12 @@
 <style>
-section { direction: rtl; text-align: right; }
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap');
+section { direction: rtl; text-align: right; font-family: 'Vazirmatn', Tahoma, sans-serif; line-height: 2; color: #2b2b2b; }
+section h1 { color: #14365e; }
+section h2 { color: #14365e; border-bottom: 2px solid #c9a227; padding-bottom: 4px; margin-top: 28px; }
 section ul { padding-right: 20px; padding-left: 0; }
+section a { color: #1a6b4a; text-decoration: none; }
+section a:hover { text-decoration: underline; }
+section strong { color: #14365e; }
 </style>
 
 # سید علی بختیاری
@@ -17,7 +23,7 @@ section ul { padding-right: 20px; padding-left: 0; }
 
 - **[سیستم میکروسرویس کتابخانه](https://github.com/newdevchristine/LibraryMicroservicesProject)** — پروژه دانشگاهی شامل دو سرویس مستقل .NET (کتاب و کاربر) و داشبورد React/TypeScript، با عملیات CRUD و مستندات OpenAPI.
 - **[HotelFlow — سیستم مدیریت هتل](https://github.com/newdevchristine/HotelFlow)** — صفحات داشبورد، رزروها، مهمانان، حسابداری و خانه‌داری با React و Tailwind (رابط فارسی راست‌چین).
-- **[پنل مدیریت داروخانه](https://github.com/newdevchristine/pharmacy-management-0)** — نرم‌افزار دسکتاپ C# با پایگاه داده رابطه‌ای برای موجودی و فروش داروخانه.
+- **[پنل مدیریت داروخانه](https://github.com/newdevchristine/PharmacyManagementSystem)** — نرم‌افزار دسکتاپ C# با پایگاه داده رابطه‌ای برای موجودی و فروش داروخانه.
 
 ## مهارت‌ها
 
@@ -44,5 +50,4 @@ section ul { padding-right: 20px; padding-left: 0; }
 
 قم · ۰۹۰۲۴۵۸۳۶۴۴ · christinedfulmerc@gmail.com
 [GitHub](https://github.com/newdevchristine) · [LinkedIn](https://www.linkedin.com/in/ali-b-628b58433/)
-
 
