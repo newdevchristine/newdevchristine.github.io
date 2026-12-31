@@ -12,13 +12,13 @@
 
 ## پروژه‌های دانشگاهی و شخصی
 
-**سیستم میکروسرویس کتابخانه** — [github.com/newdevchristine/LibraryMicroservicesProject](https://github.com/newdevchristine/LibraryMicroservicesProject)
+**سیستم میکروسرویس کتابخانه** — [newdevchristine/LibraryMicroservicesProject](https://github.com/newdevchristine/LibraryMicroservicesProject)
 پروژه دانشگاهی شامل دو سرویس مستقل .NET (کتاب و کاربر) و داشبورد React/TypeScript، با عملیات CRUD و مستندات OpenAPI.
 
-**HotelFlow — سیستم مدیریت هتل** — [github.com/newdevchristine/HotelFlow](https://github.com/newdevchristine/HotelFlow)
+**HotelFlow — سیستم مدیریت هتل** — [newdevchristine/HotelFlow](https://github.com/newdevchristine/HotelFlow)
 در پروژه آزمایشگاه مهندسی نرم‌افزار، پنج صفحه داشبورد، رزروها، مهمانان، حسابداری و خانه‌داری را با React و Tailwind نوشتم (رابط فارسی راست‌چین)
 
-**پنل مدیریت داروخانه** — [github.com/newdevchristine/PharmacyManagementSystem](https://github.com/newdevchristine/PharmacyManagementSystem)
+**پنل مدیریت داروخانه** — [PharmacyManagementSystem](https://github.com/newdevchristine/pharmacy-management-0)
 نرم‌افزار دسکتاپ C# با پایگاه داده رابطه‌ای برای ثبت و سازمان‌دهی موجودی و فروش داروخانه.
 
 ## مهارت‌ها
