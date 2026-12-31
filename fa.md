@@ -1,4 +1,3 @@
-<div dir="rtl" lang="fa" markdown="1">
 
 # سید علی بختیاری
 
@@ -14,7 +13,7 @@
 
 - **[سیستم میکروسرویس کتابخانه](https://github.com/newdevchristine/LibraryMicroservicesProject)** — پروژه دانشگاهی شامل دو سرویس مستقل .NET (کتاب و کاربر) و داشبورد React/TypeScript، با عملیات CRUD و مستندات OpenAPI.
 - **[HotelFlow — سیستم مدیریت هتل](https://github.com/newdevchristine/HotelFlow)** — صفحات داشبورد، رزروها، مهمانان، حسابداری و خانه‌داری با React و Tailwind (رابط فارسی راست‌چین).
-- **[پنل مدیریت داروخانه](https://github.com/newdevchristine/PharmacyManagementSystem)** — نرم‌افزار دسکتاپ C# با پایگاه داده رابطه‌ای برای موجودی و فروش داروخانه.
+- **[پنل مدیریت داروخانه](https://github.com/newdevchristine/pharmacy-management-0)** — نرم‌افزار دسکتاپ C# با پایگاه داده رابطه‌ای برای موجودی و فروش داروخانه.
 
 ## مهارت‌ها
 
@@ -42,4 +41,4 @@
 قم · ۰۹۰۲۴۵۸۳۶۴۴ · christinedfulmerc@gmail.com
 [GitHub](https://github.com/newdevchristine) · [LinkedIn](https://www.linkedin.com/in/ali-b-628b58433/)
 
-</div>
+
