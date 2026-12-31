@@ -1,3 +1,7 @@
+<style>
+section { direction: rtl; text-align: right; }
+section ul { padding-right: 20px; padding-left: 0; }
+</style>
 
 # سید علی بختیاری
 
