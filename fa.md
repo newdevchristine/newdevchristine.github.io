@@ -1,4 +1,4 @@
-<div dir="rtl" lang="fa">
+<div dir="rtl" lang="fa" markdown="1">
 
 # سید علی بختیاری
 
